@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Greek Salad",
+    "description": "Fresh tomatoes, cucumbers, red onions, green peppers and Kalamata olives, tossed with extra virgin olive oil and topped with creamy feta cheese.",
+    "price": 11.99,
+    "category": "Starters",
+    "image": "e65b41687b5cf2910a1cd0bd6517c43cd7e69e990f866b9ae54906f24b261369"
+  },
+  {
+    "title": "Grilled Sea Bass",
+    "description": "Whole sea bass grilled over open flame, served with roasted baby potatoes, charred lemon and Mediterranean herbs.",
+    "price": 21.50,
+    "category": "Mains",
+    "image": "3ec137cfab33f52b6bb7cf5c2b5d429b8a92e33c953a02c4e46873f704d0ca11"
+  },
+  {
+    "title": "Tomato Bruschetta",
+    "description": "Toasted sourdough bread topped with ripe tomatoes, garlic, basil and a drizzle of olive oil.",
+    "price": 9.50,
+    "category": "Starters",
+    "image": "7b8ff0c229e5058e9395f8a89228eaa9c827443e6bc420e88b4e4da98dd5b2f8"
+  },
+  {
+    "title": "Penne Arrabbiata",
+    "description": "Penne pasta tossed in a spicy tomato sauce with garlic, chili flakes and fresh herbs.",
+    "price": 15.99,
+    "category": "Mains",
+    "image": "02783c0b13fda97b73d73d4ac06f7b4fd70e7cb1f0dc07d29a348182bc0171b2"
+  },
+  {
+    "title": "Grilled Sausage Skewers",
+    "description": "Juicy grilled sausage bites served on skewers, finished with herbs and a light citrus glaze.",
+    "price": 12.50,
+    "category": "Starters",
+    "image": "3c2cd9f6779d3da72adb0cdc8745d564f14070ecab75455362ce7be54f5fd287"
+  },
+  {
+    "title": "Pan-Seared Salmon",
+    "description": "Crispy skin salmon fillet served over sautéed greens, vegetables and a light lemon sauce.",
+    "price": 22.99,
+    "category": "Mains",
+    "image": "cab47145671a5547fc6aeb32afb6b54be78adaf08bf6c741bcb87565e98fc4d5"
+  },
+  {
+    "title": "Chickpea & Yogurt Mezze",
+    "description": "Warm chickpeas served with herbed yogurt, olive oil and a fresh green pesto on the side.",
+    "price": 10.99,
+    "category": "Starters",
+    "image": "d067b5a157e18d5a989d6bdcb3dd019cace381da5d2dedff2fe6ab7f743b60bb"
+  },
+  {
+    "title": "Mediterranean Mezze Platter",
+    "description": "A selection of fresh Mediterranean dips, chopped salad, herbs and olive oil, perfect for sharing.",
+    "price": 14.99,
+    "category": "Starters",
+    "image": "41b2e0caae5402e372a5410c3e38f7a055e00259e0481828f5e514776ab6b548"
+  }
+]

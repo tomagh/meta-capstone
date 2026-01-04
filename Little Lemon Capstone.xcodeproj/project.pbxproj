@@ -30,11 +30,6 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		E242DED12F033269003D05A3 /* Little Lemon Capstone */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = "Little Lemon Capstone";
-			sourceTree = "<group>";
-		};
 		E242DEE12F03326D003D05A3 /* Little Lemon CapstoneTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "Little Lemon CapstoneTests";
@@ -43,6 +38,11 @@
 		E242DEEB2F03326D003D05A3 /* Little Lemon CapstoneUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "Little Lemon CapstoneUITests";
+			sourceTree = "<group>";
+		};
+		E242DF102F033341003D05A3 /* Little Lemon Capstone */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "Little Lemon Capstone";
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,10 +75,10 @@
 		E242DEC62F033269003D05A3 = {
 			isa = PBXGroup;
 			children = (
+				E242DF102F033341003D05A3 /* Little Lemon Capstone */,
 				E242DEE12F03326D003D05A3 /* Little Lemon CapstoneTests */,
 				E242DEEB2F03326D003D05A3 /* Little Lemon CapstoneUITests */,
 				E242DED02F033269003D05A3 /* Products */,
-				E242DED12F033269003D05A3 /* Little Lemon Capstone */,
 			);
 			sourceTree = "<group>";
 		};
@@ -108,7 +108,7 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				E242DED12F033269003D05A3 /* Little Lemon Capstone */,
+				E242DF102F033341003D05A3 /* Little Lemon Capstone */,
 			);
 			name = "Little Lemon Capstone";
 			packageProductDependencies = (
@@ -403,8 +403,7 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -431,8 +430,7 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

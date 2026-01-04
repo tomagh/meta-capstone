@@ -10,6 +10,7 @@ import SwiftData
 
 @main
 struct Little_Lemon_CapstoneApp: App {
+    
     var sharedModelContainer: ModelContainer = {
         let schema = Schema([
             Item.self,
